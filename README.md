@@ -7,6 +7,8 @@
   <img alt="Version" src="https://img.shields.io/badge/version-0.74.1-informational">
 </p>
 
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
+
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
@@ -19,35 +21,36 @@ This page covers the Windows setup: Node requirements, npm install, sign-in opti
 
 ## Screenshots
 
-![Gemini CLI running in a terminal with the agent session and tool calls listed](screenshots/gemini_cli_session.png)
+![Gemini CLI running in a terminal with the agent session and tool calls listed](screenshots/gemini-cli-2026-2.png)
 
-![Gemini CLI theme preview with the default dark interface](screenshots/gemini_cli_themes.png)
+![Gemini CLI theme preview with the default dark interface](screenshots/gemini-cli-2026-3.png)
 
-![Gemini CLI connected tools and extension listing](screenshots/gemini_cli_devtools.png)
+![Gemini CLI connected tools and extension listing](screenshots/gemini-cli-2026-1.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Agent loop with tools:** The model calls file read and write, grep, glob, shell and web fetch tools in sequence, printing each call so you can follow the reasoning and stop it mid-run.
-
 - **Project context files:** A GEMINI.md at the repository root is loaded into the prompt, so conventions, build commands and review rules travel with the project instead of being retyped.
-
 - **MCP servers:** Model Context Protocol clients are configured from a JSON file. Point it at a database server, a ticket system or your own service and the tools appear in the agent list.
-
 - **Approval policies:** Per tool rules allow, block or ask. YOLO mode skips the prompts in a throwaway container, and a Docker or Podman sandbox keeps file writes off the host.
-
 - **Headless mode:** The -p flag runs one prompt and exits, which is the form I use in PowerShell scripts and CI jobs. Output can be plain text, JSON or streamed JSON.
-
 - **Themes and keybindings:** Around twenty colour themes ship in the docs assets, from default dark to Solarized and Tokyo Night, plus editable keybindings in the config folder.
-
 - **Extensions and slash commands:** Custom commands live as markdown files in the project, and extensions add their own tools and prompts without touching the core install.
-
 - **Session checkpoints:** Each edit is checkpointed, so a bad run can be rolled back to a previous state of the working tree without git stash gymnastics.
 
-## How it works
+## What's new in 0.74.1
+
+- **Agent loop with tools**
+- **Project context files**
+- **MCP servers**
+- **Approval policies**
+
+## How to install
 
 1. Install Node.js 20 or newer from the official site, then check node -v and npm -v in a new terminal.
 2. Run npm install -g @google/gemini-cli and confirm the version with gemini --version.
@@ -129,6 +132,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: gemini cli 2026 · gemini cli 2026 free download · gemini cli 2026 full version · gemini cli 2026 offline installer · gemini cli 2026 windows 11 · gemini cli 2026 windows 10 · gemini cli 2026 setup · gemini cli 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
