@@ -33,7 +33,6 @@ This page covers the Windows setup: Node requirements, npm install, sign-in opti
 
 ## Features
 
-
 - **Agent loop with tools:** The model calls file read and write, grep, glob, shell and web fetch tools in sequence, printing each call so you can follow the reasoning and stop it mid-run.
 - **Project context files:** A GEMINI.md at the repository root is loaded into the prompt, so conventions, build commands and review rules travel with the project instead of being retyped.
 - **MCP servers:** Model Context Protocol clients are configured from a JSON file. Point it at a database server, a ticket system or your own service and the tools appear in the agent list.
@@ -132,9 +131,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: gemini cli 2026 · gemini cli 2026 free download · gemini cli 2026 full version · gemini cli 2026 offline installer · gemini cli 2026 windows 11 · gemini cli 2026 windows 10 · gemini cli 2026 setup · gemini cli 2026 x64*
 
 ## Credits
 
