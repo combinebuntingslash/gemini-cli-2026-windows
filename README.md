@@ -10,7 +10,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Gemini CLI puts Google's Gemini models inside the terminal you already use. Version 0.74.1 is the current release, shipped on 17 December 2026, and the project is Apache-2.0 with the source on GitHub. You point it at a folder, ask for something, and it reads files, greps through the tree, runs commands and writes the diff back.
@@ -28,7 +28,7 @@ This page covers the Windows setup: Node requirements, npm install, sign-in opti
 ![Gemini CLI connected tools and extension listing](screenshots/gemini-cli-2026-1.png)
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -129,7 +129,7 @@ Every tool call goes to the Gemini API, so file contents you let it read are tra
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cc/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Credits
