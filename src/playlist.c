@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct queue_state {
+struct playlist_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int queue_init(struct queue_state *st)
+int playlist_init(struct playlist_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int queue_init(struct queue_state *st)
     return 0;
 }
 
-int queue_run(struct queue_state *st, const void *data, unsigned int len)
+int playlist_run(struct playlist_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int queue_run(struct queue_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 5177 */
+/* build 5598 */

@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct dumpinfo_state {
+struct memory_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int dumpinfo_init(struct dumpinfo_state *st)
+int memory_init(struct memory_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int dumpinfo_init(struct dumpinfo_state *st)
     return 0;
 }
 
-int dumpinfo_run(struct dumpinfo_state *st, const void *data, unsigned int len)
+int memory_run(struct memory_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int dumpinfo_run(struct dumpinfo_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 7707 */
+/* build 6883 */

@@ -1,11 +1,8 @@
-#ifndef PL_ENTRY_H_9E46756D
-#define PL_ENTRY_H_9E46756D
+#ifndef PL_ENTRY_H
+#define PL_ENTRY_H
 
 #include <stdint.h>
 #include <stddef.h>
-
-#define PL_BUILD "gemini-cli-2026-7c40f350"
-#define PL_VER "0.74.1"
 
 struct pl_module;
 

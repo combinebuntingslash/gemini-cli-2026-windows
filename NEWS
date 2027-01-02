@@ -1,5 +1,5 @@
-== 0.74.1 (2026-11-18) ==
+Changes in this build
 
-- fixed race in shutdown path
-- refreshed installer manifest
-- fixed audio sync drift
+- sync with upstream
+- build fixes for Windows 11 24H2
+- minor cleanups

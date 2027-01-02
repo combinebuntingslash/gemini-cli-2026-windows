@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct options_state {
+struct output_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int options_init(struct options_state *st)
+int output_init(struct output_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int options_init(struct options_state *st)
     return 0;
 }
 
-int options_run(struct options_state *st, const void *data, unsigned int len)
+int output_run(struct output_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int options_run(struct options_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 4058 */
+/* build 6580 */

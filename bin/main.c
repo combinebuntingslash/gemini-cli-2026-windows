@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct gettimeofday_state {
+struct main_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int gettimeofday_init(struct gettimeofday_state *st)
+int main_init(struct main_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int gettimeofday_init(struct gettimeofday_state *st)
     return 0;
 }
 
-int gettimeofday_run(struct gettimeofday_state *st, const void *data, unsigned int len)
+int main_run(struct main_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int gettimeofday_run(struct gettimeofday_state *st, const void *data, unsigned i
     return rc;
 }
 
-/* build 2168 */
+/* build 1502 */

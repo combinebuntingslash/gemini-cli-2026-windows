@@ -27,4 +27,4 @@ int sha1_run(struct sha1_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 4542 */
+/* build 3747 */

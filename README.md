@@ -1,126 +1,131 @@
-<p align="center"><img src="screenshots/logo.png" alt="Gemini CLI 2026 logo" width="96"></p>
-<h1 align="center">Gemini CLI 2026</h1>
-<p align="center">Open source Gemini agent for the terminal: file edits, shell commands, MCP servers and long context, free with a Google account</p>
+<p align="center"><img src="screenshots/logo.png" alt="Ant Download Manager 2026 logo" width="96"></p>
+<h1 align="center">Ant Download Manager 2026</h1>
+<p align="center">Download manager with multithreaded acceleration, built-in video and audio capture, torrent and magnet support plus browser integration for Chrome, Firefox, Edge and Opera</p>
 <p align="center">
-  <img alt="License" src="https://img.shields.io/badge/license-MIT-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-MPL-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
-  <img alt="Version" src="https://img.shields.io/badge/version-0.74.1-informational">
+  <img alt="Version" src="https://img.shields.io/badge/version-2.18.3-informational">
 </p>
-
-<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cv/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ant-download-manager-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-Gemini CLI puts Google's Gemini models inside the terminal you already use. Version 0.74.1 is the current release, shipped on 17 December 2026, and the project is Apache-2.0 with the source on GitHub. You point it at a folder, ask for something, and it reads files, greps through the tree, runs commands and writes the diff back.
+Ant Download Manager is a Windows download manager that splits every file into parallel streams, resumes interrupted transfers and keeps a single queue of everything in progress. Version 2.18.3, published on 15 December 2026, is the current build for Windows: the vendor offers 32-bit (47.6 MB) and 64-bit (60.0 MB) installers of the same release.
 
-What separates it from a chat window is the loop. The agent plans a step, calls a tool, looks at the output and continues until the task is finished or it needs your approval for a command. That makes it useful for refactors, test runs and dependency upgrades, and mildly dangerous: the default policy asks before it edits a file or runs a shell command, and both rules can be tightened in settings.json.
+What separates it from a plain accelerator is the media side. The program sniffs pages in the integrated browser or via an extension for Chrome, Firefox, Edge and Opera, lists the video files on the page, and can pull HLS (M3U8) and MPEG-DASH streams or convert a downloaded video to MP3. Torrent and magnet links are handled by the same queue, and a scheduler starts transfers at set hours.
 
-This page covers the Windows setup: Node requirements, npm install, sign-in options, what the tool settings look like, MCP servers and the flags I use for scripted runs. Screenshots are taken from the project's own documentation assets.
+The first 30 days are a full trial; after that the free edition continues with a basic feature set while the PRO licence adds the full toolset with a one-year or lifetime key. AntGROUP sells the software directly from its site, supports Windows 10 and Windows 11 in 32-bit and 64-bit editions, and keeps a forum and user guide for troubleshooting. This page covers the Windows build: features, the workflow, requirements, real interface screenshots and a short FAQ. The buttons above lead to our own download page.
 
 ## Screenshots
 
-![Gemini CLI running in a terminal with the agent session and tool calls listed](screenshots/gemini-cli-2026-2.png)
+![Ant Download Manager main window with the toolbar and a list of active downloads showing progress and speed](screenshots/ant-download-manager-2026-main-window.png)
 
-![Gemini CLI theme preview with the default dark interface](screenshots/gemini-cli-2026-3.png)
-
-![Gemini CLI connected tools and extension listing](screenshots/gemini-cli-2026-1.png)
+![Ant Download Manager Download video dialog listing available video formats and resolutions for a page](screenshots/ant-download-manager-2026-video-download.png)
 
 <p align="center">
-  <a href="https://software-expert.cv/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ant-download-manager-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## Features
+## What's inside
 
-- **Agent loop with tools:** The model calls file read and write, grep, glob, shell and web fetch tools in sequence, printing each call so you can follow the reasoning and stop it mid-run.
-- **Project context files:** A GEMINI.md at the repository root is loaded into the prompt, so conventions, build commands and review rules travel with the project instead of being retyped.
-- **MCP servers:** Model Context Protocol clients are configured from a JSON file. Point it at a database server, a ticket system or your own service and the tools appear in the agent list.
-- **Approval policies:** Per tool rules allow, block or ask. YOLO mode skips the prompts in a throwaway container, and a Docker or Podman sandbox keeps file writes off the host.
-- **Headless mode:** The -p flag runs one prompt and exits, which is the form I use in PowerShell scripts and CI jobs. Output can be plain text, JSON or streamed JSON.
-- **Themes and keybindings:** Around twenty colour themes ship in the docs assets, from default dark to Solarized and Tokyo Night, plus editable keybindings in the config folder.
-- **Extensions and slash commands:** Custom commands live as markdown files in the project, and extensions add their own tools and prompts without touching the core install.
-- **Session checkpoints:** Each edit is checkpointed, so a bad run can be rolled back to a previous state of the working tree without git stash gymnastics.
+- **Multithreaded downloads:** Each file is split into several parallel threads to saturate the connection, and transfers can be paused, resumed and reordered in the queue.
+- **Built-in browser:** An internal browser browses pages inside the program, so clicking a download link hands the file straight to the manager without touching the system browser.
+- **Browser integration:** Extensions for Chrome, Firefox, Edge and Opera pass links to Ant Download Manager and show a button on video pages.
+- **Video download:** The Download video window lists the available resolutions and formats for a page, from 4K video frames down to audio-only choices.
+- **HLS and MPEG-DASH:** Streams split into M3U8 playlists or MPEG-DASH segments are reassembled into one file instead of being saved fragment by fragment.
+- **Audio extraction:** Downloaded video can be converted to MP3 inside the program, so a music clip does not need a separate converter.
+- **Download video:** A dedicated dialog reads the media metadata of the page, shows bitrate, resolution and FPS for each candidate and lets you pick the format.
+- **Torrent and magnet links:** Torrent files and magnet links are accepted by the same download list, with a dedicated torrent section explained in the vendor's help pages.
+- **Scheduler:** Queues can be started at a chosen time and files can be grouped into queues, so overnight downloads run without supervision.
+- **Site credentials and folder rules:** The Sites manager stores logins for sites that require an account and keeps rules for where different kinds of files are saved.
+- **Post-processing:** Finished files can be converted between WEBP, AVIF and JPEG, and the list can be searched or filtered by status, size or type.
+- **Command line and proxy support:** The program accepts proxy and VPN connections, and the vendor documents command line parameters for automation.
 
-## What's new in 0.74.1
+## How it works
 
-- **Agent loop with tools**
-- **Project context files**
-- **MCP servers**
-- **Approval policies**
-
-## How to install
-
-1. Install Node.js 20 or newer from the official site, then check node -v and npm -v in a new terminal.
-2. Run npm install -g @google/gemini-cli and confirm the version with gemini --version.
-3. Start gemini in a project folder. The first run asks how to authenticate: a personal Google account in the browser or a GEMINI_API_KEY from Google AI Studio.
-4. Create a GEMINI.md in the repository root with build, test and style notes, then restart the session so the file is read.
-5. Ask for a small change first and watch which tools are called. Approve edits one by one until you trust the pattern.
-6. For unattended runs use gemini -p "run the tests" --output-format json, and keep /yolo off outside a sandbox.
+1. Press one of the download buttons on this page and take the installer for your Windows edition (x32 or x64) from the landing page. Run it and follow the wizard.
+2. Paste a link from the clipboard or drag it onto the main window; Ant Download Manager adds it to the queue and asks for a destination folder and queue name.
+3. For video, open the page in the built-in browser or click the extension icon in Chrome, Firefox, Edge or Opera. The Download video dialog lists the formats and resolutions; pick one and confirm.
+4. Use Queues and the scheduler to batch transfers, for example to start a set of files at night. The list shows status, size, progress, speed and elapsed time for every item.
+5. After the trial ends, enter the PRO key under Config if you need the full feature set. The free edition keeps working with its basic download features.
 
 ## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows 10 21H2 x64 or Windows 11 | Windows 11 24H2 |
-| Runtime | Node.js 20 LTS or newer, npm 10 | Node.js 22 LTS |
-| Terminal | Windows Terminal or PowerShell 7 | Windows Terminal with PowerShell 7.4 |
-| Memory | 4 GB free RAM | 8 GB or more with large repositories open |
-| Disk | About 1 GB for the npm package and cache | SSD with room for the working repository |
-| Network | HTTPS to the Gemini API; a proxy is supported through HTTPS_PROXY | Broadband, 10 Mbps or better |
-| GPU | None | None |
-| Account | Personal Google account or a Gemini API key | API key for scripted runs |
+| Operating System | Windows 7 through Windows 11, 32-bit and 64-bit | Windows 10 or Windows 11 x64 |
+| Processor | Any x86 or x64 CPU | Multi-core x64 processor |
+| Memory (RAM) | 512 MB available | 2 GB or more with large queues |
+| Disk Space | About 120 MB for the application | SSD with space for downloads |
+| Network | Internet connection required | Broadband; proxy and VPN connections supported |
+| Browser | Not required for direct links | Chrome, Firefox, Edge or Opera with the AntDM extension |
+| Licence | 30-day trial, then the free edition | PRO key, one-year or lifetime |
 
 ## Compatibility
 
-- Windows 10 21H2 and later, Windows 11 (24H2 and 25H2 tested)
-- Node.js 20 LTS, 22 LTS and 24 on x64 and arm64
-- Windows Terminal, PowerShell 7, cmd and Git Bash
-- Works inside WSL 2 with the same npm package
-- Repository-agnostic: any folder git can track
-- No admin rights needed for a global npm install under the user profile
+- Windows 7, 8, 10 and 11 in 32-bit and 64-bit editions
+- Extensions for Chrome, Firefox, Edge and Opera
+- HTTP, HTTPS and FTP links, plus HLS and MPEG-DASH streams
+- Torrent files and magnet links
+- Proxy servers and VPN connections
+- Sites that require a login through the built-in Sites manager
 
 ## FAQ
 
 <details>
-<summary>Is it free?</summary>
+<summary>Is Ant Download Manager free?</summary>
 
-The CLI is Apache-2.0 and costs nothing. Requests with a personal Google account come with a generous free tier and fixed rate limits; with an API key you pay Google per token at standard API prices.
-
-</details>
-
-<details>
-<summary>Does it need an API key?</summary>
-
-No. The browser sign-in flow with a Google account is enough for normal use. An API key is the better choice for scripts and CI, where there is no browser.
+Yes, with limits. The first 30 days are a full trial, and after that the free edition continues with basic features; the PRO licence adds the complete toolset with a one-year or lifetime key.
 
 </details>
 
 <details>
-<summary>Which models can it use?</summary>
+<summary>Which version is this?</summary>
 
-The Gemini models exposed for the CLI at the time of the release, selectable with the /model command or a flag. The default is the current Pro tier for planning and a lighter model where the config asks for speed.
-
-</details>
-
-<details>
-<summary>Can it run without asking for approval?</summary>
-
-Yes, with the yolo setting or by allowing specific tools in settings.json. Do that only inside a container. The sandbox flags run the shell in Docker or Podman and keep writes off the host.
+2.18.3, published on 15 December 2026 on antdownloadmanager.com, with 32-bit and 64-bit installers.
 
 </details>
 
 <details>
-<summary>How do I use it behind a proxy?</summary>
+<summary>Can it download from streaming sites?</summary>
 
-Set HTTPS_PROXY and NO_PROXY in the environment before launching. The CLI reads the usual Node variables and needs no extra config.
+It can grab direct media files, HLS (M3U8) playlists and MPEG-DASH streams, and can convert downloaded video to MP3. Sites with DRM protection are not supported.
 
 </details>
 
 <details>
-<summary>Does it send my code anywhere?</summary>
+<summary>Does it support torrents?</summary>
 
-Every tool call goes to the Gemini API, so file contents you let it read are transmitted to Google. Keep secrets out of the workspace or block the tools that read them.
+Yes. Torrent files and magnet links join the same download list, with a separate torrent section in the user guide.
+
+</details>
+
+<details>
+<summary>Which browsers are supported?</summary>
+
+Chrome, Firefox, Edge and Opera, through the vendor extension; there is also a built-in browser that needs no extension.
+
+</details>
+
+<details>
+<summary>Does it work on Windows 11?</summary>
+
+Yes, Windows 7 through Windows 11 are supported in both 32-bit and 64-bit editions.
+
+</details>
+
+<details>
+<summary>Can I use a proxy or VPN?</summary>
+
+Yes, proxy servers and VPN connections are supported in the program settings.
+
+</details>
+
+<details>
+<summary>Where do the download buttons take me?</summary>
+
+To our own download page for Ant Download Manager. This repository is an independent reference page and does not host the vendor installer.
 
 </details>
 
@@ -129,13 +134,9 @@ Every tool call goes to the Gemini API, so file contents you let it read are tra
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cv/download_gemini-cli-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_ant-download-manager-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-## Credits
-
-This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
-Released under the MIT License. Copyright (c) 2026 Nikita Volkov.
+Released under the MPL-2.0 License. Copyright (c) 2026 Petr Svoboda.

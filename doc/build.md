@@ -14,5 +14,3 @@ open an issue with the section name.
 
 Long builds on Windows can take a while the first time; incremental builds after
 that are a few seconds.
-
-# build e05d7a4060

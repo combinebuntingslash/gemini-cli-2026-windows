@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct events_state {
+struct test_queue_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int events_init(struct events_state *st)
+int test_queue_init(struct test_queue_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int events_init(struct events_state *st)
     return 0;
 }
 
-int events_run(struct events_state *st, const void *data, unsigned int len)
+int test_queue_run(struct test_queue_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int events_run(struct events_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 3491 */
+/* build 5205 */
