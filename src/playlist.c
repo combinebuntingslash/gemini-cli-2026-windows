@@ -27,4 +27,4 @@ int playlist_run(struct playlist_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 5598 */
+/* build 7841 */
